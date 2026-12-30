@@ -3754,5 +3754,137 @@
             "scroll_pct": 100
         },
         "sample": false
+    },
+    {
+        "id": "ev-e150045006",
+        "event": "page_view",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/index.php",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798644056,
+        "date": "2026-12-30 17:20:56",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-e3bd2f18a3",
+        "event": "chat_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/index.php",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798644137,
+        "date": "2026-12-30 17:22:17",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-7b34b3cf07",
+        "event": "chat_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/index.php",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798644139,
+        "date": "2026-12-30 17:22:19",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-d739f0d266",
+        "event": "chat_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/index.php",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798644140,
+        "date": "2026-12-30 17:22:20",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-59f9e9e4c0",
+        "event": "page_leave",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/index.php",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798644147,
+        "date": "2026-12-30 17:22:27",
+        "meta": {
+            "duration_sec": 91,
+            "scroll_pct": 0
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-94fdbfad0a",
+        "event": "page_view",
+        "vid": "v_78j82kzmkswn",
+        "sid": "s_znzft43tkswn",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798644638,
+        "date": "2026-12-30 17:30:38",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-ba35f63b38",
+        "event": "page_leave",
+        "vid": "v_78j82kzmkswn",
+        "sid": "s_znzft43tkswn",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798644640,
+        "date": "2026-12-30 17:30:40",
+        "meta": {
+            "duration_sec": 6,
+            "scroll_pct": 0
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-9b53b6af3f",
+        "event": "page_view",
+        "vid": "v_kdha9jcaorvb",
+        "sid": "s_z9yq9vxporvc",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798644823,
+        "date": "2026-12-30 17:33:43",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-27ab59cc29",
+        "event": "page_leave",
+        "vid": "v_kdha9jcaorvb",
+        "sid": "s_z9yq9vxporvc",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798644825,
+        "date": "2026-12-30 17:33:45",
+        "meta": {
+            "duration_sec": 6,
+            "scroll_pct": 0
+        },
+        "sample": false
     }
 ]

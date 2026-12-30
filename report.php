@@ -124,7 +124,7 @@ if ($isLogged) {
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>لوحة الإدارة والتقارير الحية | <?= e(SITE_NAME) ?></title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -668,6 +668,7 @@ if ($isLogged) {
 <?php if ($isLogged): ?>
 <script>window.SHARIF_ADMIN = <?= json_encode($adminBoot, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;</script>
 <script src="assets/admin.js"></script>
+<script src="assets/ux-mobile.js"></script>
 <?php else: ?>
 <script>
 (() => {

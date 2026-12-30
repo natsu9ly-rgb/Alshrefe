@@ -263,6 +263,14 @@ html[data-theme="dark"] .rbac-banner { color: #fde68a; }
   .two-col { grid-template-columns: 1fr; }
   .hbar { grid-template-columns: 90px 1fr 90px; }
   .status-strip { grid-template-columns: repeat(2, 1fr); }
+  .admin-tabs { -webkit-overflow-scrolling: touch; scroll-snap-type: x proximity; scrollbar-width: none; }
+  .admin-tabs::-webkit-scrollbar { display: none; }
+  .admin-tabs .tab-btn { scroll-snap-align: center; min-height: 42px; }
+  .table-wrap { -webkit-overflow-scrolling: touch; }
+}
+@media (max-width: 640px) {
+  .hourly-grid { grid-template-columns: repeat(6, 1fr); }
+  .img-upload-box { grid-template-columns: 1fr; }
 }
 @media print {
   .no-print, .topbar, .admin-tabs, .live-bar { display: none !important; }

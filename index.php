@@ -31,7 +31,7 @@ $topCoupon = $publicCoupons[0] ?? null;
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title><?= e(SITE_NAME . ' ' . SITE_TAGLINE) ?> | تسوق ذكي بالذكاء الاصطناعي</title>
   <meta name="description" content="متجر الشريف للمواد والأدوات المنزلية: مطبخ، أجهزة كهربائية، تنظيف، مفروشات وديكور مع مساعد تسوق ذكي وأكواد خصم وتوصيل سريع.">
   <meta name="theme-color" content="#1e352a">
@@ -400,5 +400,6 @@ $topCoupon = $publicCoupons[0] ?? null;
 <script>window.SHARIF = <?= json_encode($boot, JSON_UNESCAPED_UNICODE | JSON_HEX_TAG | JSON_HEX_AMP | JSON_HEX_APOS | JSON_HEX_QUOT) ?>;</script>
 <script src="assets/tracker.js"></script>
 <script src="assets/app.js"></script>
+<script src="assets/ux-mobile.js"></script>
 </body>
 </html>
