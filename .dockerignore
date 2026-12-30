@@ -1,0 +1,12 @@
+.git
+.gitignore
+.vercel
+data/.settings.json
+data/.ratelimit.json
+.env
+.env.*
+*.bat
+*.log
+README.md
+Thumbs.db
+.DS_Store

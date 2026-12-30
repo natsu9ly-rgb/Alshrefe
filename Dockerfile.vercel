@@ -1,0 +1,47 @@
+FROM php:8.4-apache
+
+# Enable Apache modules, security rules, PHP production defaults, and dynamic PORT entrypoint
+RUN a2enmod rewrite headers \
+    && printf '%s\n' \
+      'ServerName localhost' \
+      '<Directory /var/www/html>' \
+      '    Options -Indexes +FollowSymLinks' \
+      '    AllowOverride All' \
+      '    Require all granted' \
+      '</Directory>' \
+      '<DirectoryMatch "^/var/www/html/(data|includes)(/|$)">' \
+      '    Require all denied' \
+      '</DirectoryMatch>' \
+      '<FilesMatch "^(config\.php|router\.php|README\.md|Dockerfile\.vercel|\.dockerignore|\.gitignore|\.env.*|.*\.bat)$">' \
+      '    Require all denied' \
+      '</FilesMatch>' \
+      > /etc/apache2/conf-available/sharif-security.conf \
+    && a2enconf sharif-security \
+    && printf '%s\n' \
+      'expose_php = Off' \
+      'display_errors = Off' \
+      'log_errors = On' \
+      'upload_max_filesize = 8M' \
+      'post_max_size = 10M' \
+      'date.timezone = Africa/Tripoli' \
+      > /usr/local/etc/php/conf.d/sharif.ini \
+    && printf '%s\n' \
+      '#!/bin/sh' \
+      'set -e' \
+      'P="${PORT:-80}"' \
+      'sed -i -E "s/^Listen [0-9]+/Listen ${P}/" /etc/apache2/ports.conf' \
+      'sed -i -E "s/<VirtualHost \*:[0-9]+>/<VirtualHost *:${P}>/" /etc/apache2/sites-available/000-default.conf' \
+      'exec apache2-foreground' \
+      > /usr/local/bin/start-apache.sh \
+    && chmod +x /usr/local/bin/start-apache.sh
+
+WORKDIR /var/www/html
+COPY . /var/www/html
+
+# Ensure runtime JSON data and uploaded product image directories are writable by Apache
+RUN mkdir -p /var/www/html/data /var/www/html/assets/img/products \
+    && chown -R www-data:www-data /var/www/html/data /var/www/html/assets/img/products \
+    && chmod -R 775 /var/www/html/data /var/www/html/assets/img/products
+
+EXPOSE 80
+CMD ["/usr/local/bin/start-apache.sh"]

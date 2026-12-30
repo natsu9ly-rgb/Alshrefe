@@ -1,0 +1,3758 @@
+[
+    {
+        "id": "ev-6f9337c631",
+        "event": "page_view",
+        "vid": "v_seed_06",
+        "sid": "s_seed_030",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "tablet",
+        "ts": 1797977373,
+        "date": "2026-12-23 00:09:33",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-a5b02aafdc",
+        "event": "product_view",
+        "vid": "v_seed_06",
+        "sid": "s_seed_030",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "tablet",
+        "ts": 1797977413,
+        "date": "2026-12-23 00:10:13",
+        "meta": {
+            "product_id": 2,
+            "product_name": "طقم سكاكين ستانلس 6 قطع",
+            "category": "مطبخ",
+            "price": 95
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-51f2d0beb2",
+        "event": "page_leave",
+        "vid": "v_seed_06",
+        "sid": "s_seed_030",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "tablet",
+        "ts": 1797977539,
+        "date": "2026-12-23 00:12:19",
+        "meta": {
+            "duration_sec": 166,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-6e768adf3f",
+        "event": "page_view",
+        "vid": "v_seed_24",
+        "sid": "s_seed_024",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "tablet",
+        "ts": 1798001551,
+        "date": "2026-12-23 06:52:31",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b27cb50aac",
+        "event": "product_view",
+        "vid": "v_seed_24",
+        "sid": "s_seed_024",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "tablet",
+        "ts": 1798001591,
+        "date": "2026-12-23 06:53:11",
+        "meta": {
+            "product_id": 10,
+            "product_name": "طقم مفارش سرير قطن 100%",
+            "category": "مفروشات",
+            "price": 140
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4271162497",
+        "event": "page_leave",
+        "vid": "v_seed_24",
+        "sid": "s_seed_024",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "tablet",
+        "ts": 1798001783,
+        "date": "2026-12-23 06:56:23",
+        "meta": {
+            "duration_sec": 232,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-9e3b95d613",
+        "event": "page_view",
+        "vid": "v_seed_18",
+        "sid": "s_seed_018",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "tablet",
+        "ts": 1798022329,
+        "date": "2026-12-23 12:38:49",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-37ea451d93",
+        "event": "product_view",
+        "vid": "v_seed_18",
+        "sid": "s_seed_018",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "tablet",
+        "ts": 1798022369,
+        "date": "2026-12-23 12:39:29",
+        "meta": {
+            "product_id": 4,
+            "product_name": "غلاية مياه كهربائية 1.7 لتر",
+            "category": "أجهزة كهربائية",
+            "price": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e6933631ee",
+        "event": "page_leave",
+        "vid": "v_seed_18",
+        "sid": "s_seed_018",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "tablet",
+        "ts": 1798022387,
+        "date": "2026-12-23 12:39:47",
+        "meta": {
+            "duration_sec": 58,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c662fbbef5",
+        "event": "add_to_cart",
+        "vid": "v_seed_18",
+        "sid": "s_seed_018",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "tablet",
+        "ts": 1798022424,
+        "date": "2026-12-23 12:40:24",
+        "meta": {
+            "product_id": 4,
+            "product_name": "غلاية مياه كهربائية 1.7 لتر",
+            "qty": 1,
+            "value": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c2a62f79ad",
+        "event": "page_view",
+        "vid": "v_seed_12",
+        "sid": "s_seed_036",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798042995,
+        "date": "2026-12-23 18:23:15",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1ff19dd9a2",
+        "event": "page_leave",
+        "vid": "v_seed_12",
+        "sid": "s_seed_036",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798043095,
+        "date": "2026-12-23 18:24:55",
+        "meta": {
+            "duration_sec": 100,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c6998fea1e",
+        "event": "page_view",
+        "vid": "v_seed_12",
+        "sid": "s_seed_012",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "tablet",
+        "ts": 1798043107,
+        "date": "2026-12-23 18:25:07",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-d51de7ff96",
+        "event": "product_view",
+        "vid": "v_seed_12",
+        "sid": "s_seed_012",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "tablet",
+        "ts": 1798043147,
+        "date": "2026-12-23 18:25:47",
+        "meta": {
+            "product_id": 12,
+            "product_name": "مصباح LED ذكي بالواي فاي",
+            "category": "إضاءة",
+            "price": 42
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-d2eecaf44a",
+        "event": "add_to_cart",
+        "vid": "v_seed_12",
+        "sid": "s_seed_012",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "tablet",
+        "ts": 1798043202,
+        "date": "2026-12-23 18:26:42",
+        "meta": {
+            "product_id": 12,
+            "product_name": "مصباح LED ذكي بالواي فاي",
+            "qty": 1,
+            "value": 42
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-afea42d37d",
+        "event": "page_leave",
+        "vid": "v_seed_12",
+        "sid": "s_seed_012",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "tablet",
+        "ts": 1798043231,
+        "date": "2026-12-23 18:27:11",
+        "meta": {
+            "duration_sec": 124,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-87cbc1d9dd",
+        "event": "page_view",
+        "vid": "v_seed_23",
+        "sid": "s_seed_023",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798077014,
+        "date": "2026-12-24 03:50:14",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-6319149d33",
+        "event": "search",
+        "vid": "v_seed_23",
+        "sid": "s_seed_023",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798077032,
+        "date": "2026-12-24 03:50:32",
+        "meta": {
+            "query": "قلاية هوائية",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-445bbb553b",
+        "event": "product_view",
+        "vid": "v_seed_23",
+        "sid": "s_seed_023",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798077054,
+        "date": "2026-12-24 03:50:54",
+        "meta": {
+            "product_id": 9,
+            "product_name": "علب تخزين زجاجية 5 قطع",
+            "category": "مطبخ",
+            "price": 59
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c7658aeff1",
+        "event": "page_leave",
+        "vid": "v_seed_23",
+        "sid": "s_seed_023",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798077217,
+        "date": "2026-12-24 03:53:37",
+        "meta": {
+            "duration_sec": 203,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-870a8cc82b",
+        "event": "page_view",
+        "vid": "v_seed_17",
+        "sid": "s_seed_017",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798097792,
+        "date": "2026-12-24 09:36:32",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4be26346a7",
+        "event": "search",
+        "vid": "v_seed_17",
+        "sid": "s_seed_017",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798097810,
+        "date": "2026-12-24 09:36:50",
+        "meta": {
+            "query": "سجادة صالون",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-02afebb557",
+        "event": "product_view",
+        "vid": "v_seed_17",
+        "sid": "s_seed_017",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798097832,
+        "date": "2026-12-24 09:37:12",
+        "meta": {
+            "product_id": 3,
+            "product_name": "خلاط كهربائي 1000 وات",
+            "category": "أجهزة كهربائية",
+            "price": 185
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-90edd03b12",
+        "event": "product_view",
+        "vid": "v_seed_17",
+        "sid": "s_seed_017",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798097862,
+        "date": "2026-12-24 09:37:42",
+        "meta": {
+            "product_id": 8,
+            "product_name": "سلة غسيل قابلة للطي",
+            "category": "تنظيم وتخزين",
+            "price": 20
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-7fdbf6615f",
+        "event": "add_to_cart",
+        "vid": "v_seed_17",
+        "sid": "s_seed_017",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798097887,
+        "date": "2026-12-24 09:38:07",
+        "meta": {
+            "product_id": 3,
+            "product_name": "خلاط كهربائي 1000 وات",
+            "qty": 1,
+            "value": 185
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-ae4f2445d5",
+        "event": "page_leave",
+        "vid": "v_seed_17",
+        "sid": "s_seed_017",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798098061,
+        "date": "2026-12-24 09:41:01",
+        "meta": {
+            "duration_sec": 269,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-56eb1ed1b7",
+        "event": "page_view",
+        "vid": "v_seed_11",
+        "sid": "s_seed_035",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798118458,
+        "date": "2026-12-24 15:20:58",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1edcc479c0",
+        "event": "search",
+        "vid": "v_seed_11",
+        "sid": "s_seed_035",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798118476,
+        "date": "2026-12-24 15:21:16",
+        "meta": {
+            "query": "طقم حلل جرانيت",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-61d02bf9f0",
+        "event": "page_leave",
+        "vid": "v_seed_11",
+        "sid": "s_seed_035",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798118529,
+        "date": "2026-12-24 15:22:09",
+        "meta": {
+            "duration_sec": 71,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f6f64bd47a",
+        "event": "page_view",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118570,
+        "date": "2026-12-24 15:22:50",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e1a66277fd",
+        "event": "search",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118588,
+        "date": "2026-12-24 15:23:08",
+        "meta": {
+            "query": "فلتر مياه 7 مراحل",
+            "results_count": 0
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-641072fb53",
+        "event": "product_view",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118610,
+        "date": "2026-12-24 15:23:30",
+        "meta": {
+            "product_id": 11,
+            "product_name": "فوط حمام قطن مصري 4 قطع",
+            "category": "مفروشات",
+            "price": 69
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-80c28c0cd2",
+        "event": "chat_open",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118625,
+        "date": "2026-12-24 15:23:45",
+        "meta": [],
+        "sample": true
+    },
+    {
+        "id": "ev-d2c7ddfc1e",
+        "event": "chat_message",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118638,
+        "date": "2026-12-24 15:23:58",
+        "meta": {
+            "topic": "استشارة شراء"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-d1caa88215",
+        "event": "add_to_cart",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118665,
+        "date": "2026-12-24 15:24:25",
+        "meta": {
+            "product_id": 11,
+            "product_name": "فوط حمام قطن مصري 4 قطع",
+            "qty": 1,
+            "value": 69
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f71cbf16ba",
+        "event": "page_leave",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118665,
+        "date": "2026-12-24 15:24:25",
+        "meta": {
+            "duration_sec": 95,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-969d7705bd",
+        "event": "checkout_start",
+        "vid": "v_seed_11",
+        "sid": "s_seed_011",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798118710,
+        "date": "2026-12-24 15:25:10",
+        "meta": {
+            "cart_total": 69,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-65a8f2f9c5",
+        "event": "page_view",
+        "vid": "v_seed_05",
+        "sid": "s_seed_029",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798139236,
+        "date": "2026-12-24 21:07:16",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-a9780440ce",
+        "event": "search",
+        "vid": "v_seed_05",
+        "sid": "s_seed_029",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798139254,
+        "date": "2026-12-24 21:07:34",
+        "meta": {
+            "query": "مصباح ذكي",
+            "results_count": 2
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-2486d70733",
+        "event": "product_view",
+        "vid": "v_seed_05",
+        "sid": "s_seed_029",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798139276,
+        "date": "2026-12-24 21:07:56",
+        "meta": {
+            "product_id": 1,
+            "product_name": "طقم حلل جرانيت 10 قطع",
+            "category": "مطبخ",
+            "price": 390
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f5c810a0a2",
+        "event": "product_view",
+        "vid": "v_seed_05",
+        "sid": "s_seed_029",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798139306,
+        "date": "2026-12-24 21:08:26",
+        "meta": {
+            "product_id": 6,
+            "product_name": "ممسحة دوارة مع جردل",
+            "category": "تنظيف",
+            "price": 49
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b87007a04b",
+        "event": "page_leave",
+        "vid": "v_seed_05",
+        "sid": "s_seed_029",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798139373,
+        "date": "2026-12-24 21:09:33",
+        "meta": {
+            "duration_sec": 137,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-9784156710",
+        "event": "page_view",
+        "vid": "v_seed_22",
+        "sid": "s_seed_022",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798152477,
+        "date": "2026-12-25 00:47:57",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-2bffdbcbb7",
+        "event": "category_filter",
+        "vid": "v_seed_22",
+        "sid": "s_seed_022",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798152502,
+        "date": "2026-12-25 00:48:22",
+        "meta": {
+            "category": "مطبخ"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-fd8b65c3dd",
+        "event": "product_view",
+        "vid": "v_seed_22",
+        "sid": "s_seed_022",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798152517,
+        "date": "2026-12-25 00:48:37",
+        "meta": {
+            "product_id": 8,
+            "product_name": "سلة غسيل قابلة للطي",
+            "category": "تنظيم وتخزين",
+            "price": 20
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-85b8045ee0",
+        "event": "page_leave",
+        "vid": "v_seed_22",
+        "sid": "s_seed_022",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "desktop",
+        "ts": 1798152651,
+        "date": "2026-12-25 00:50:51",
+        "meta": {
+            "duration_sec": 174,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e6758dc7d1",
+        "event": "page_view",
+        "vid": "v_seed_16",
+        "sid": "s_seed_016",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798173255,
+        "date": "2026-12-25 06:34:15",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e089040d71",
+        "event": "category_filter",
+        "vid": "v_seed_16",
+        "sid": "s_seed_016",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798173280,
+        "date": "2026-12-25 06:34:40",
+        "meta": {
+            "category": "أجهزة كهربائية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-defc9229fb",
+        "event": "product_view",
+        "vid": "v_seed_16",
+        "sid": "s_seed_016",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798173295,
+        "date": "2026-12-25 06:34:55",
+        "meta": {
+            "product_id": 2,
+            "product_name": "طقم سكاكين ستانلس 6 قطع",
+            "category": "مطبخ",
+            "price": 95
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f49b51bb20",
+        "event": "chat_open",
+        "vid": "v_seed_16",
+        "sid": "s_seed_016",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798173310,
+        "date": "2026-12-25 06:35:10",
+        "meta": [],
+        "sample": true
+    },
+    {
+        "id": "ev-abeac4da21",
+        "event": "chat_message",
+        "vid": "v_seed_16",
+        "sid": "s_seed_016",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798173323,
+        "date": "2026-12-25 06:35:23",
+        "meta": {
+            "topic": "استشارة شراء"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0c063170a3",
+        "event": "add_to_cart",
+        "vid": "v_seed_16",
+        "sid": "s_seed_016",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798173350,
+        "date": "2026-12-25 06:35:50",
+        "meta": {
+            "product_id": 2,
+            "product_name": "طقم سكاكين ستانلس 6 قطع",
+            "qty": 1,
+            "value": 95
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4f859e3efe",
+        "event": "page_leave",
+        "vid": "v_seed_16",
+        "sid": "s_seed_016",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798173495,
+        "date": "2026-12-25 06:38:15",
+        "meta": {
+            "duration_sec": 240,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-9263d67116",
+        "event": "page_view",
+        "vid": "v_seed_10",
+        "sid": "s_seed_034",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798193921,
+        "date": "2026-12-25 12:18:41",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-95f357ba52",
+        "event": "category_filter",
+        "vid": "v_seed_10",
+        "sid": "s_seed_034",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798193946,
+        "date": "2026-12-25 12:19:06",
+        "meta": {
+            "category": "إضاءة"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-489a967b62",
+        "event": "page_leave",
+        "vid": "v_seed_10",
+        "sid": "s_seed_034",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798194203,
+        "date": "2026-12-25 12:23:23",
+        "meta": {
+            "duration_sec": 282,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c5585875ff",
+        "event": "page_view",
+        "vid": "v_seed_04",
+        "sid": "s_seed_028",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798214699,
+        "date": "2026-12-25 18:04:59",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-97d0b1263b",
+        "event": "category_filter",
+        "vid": "v_seed_04",
+        "sid": "s_seed_028",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798214724,
+        "date": "2026-12-25 18:05:24",
+        "meta": {
+            "category": "تنظيم وتخزين"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4a79bec05c",
+        "event": "product_view",
+        "vid": "v_seed_04",
+        "sid": "s_seed_028",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798214739,
+        "date": "2026-12-25 18:05:39",
+        "meta": {
+            "product_id": 14,
+            "product_name": "ساعة حائط ديكور صامتة",
+            "category": "ديكور",
+            "price": 55
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c5c557fadd",
+        "event": "page_leave",
+        "vid": "v_seed_04",
+        "sid": "s_seed_028",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "desktop",
+        "ts": 1798214807,
+        "date": "2026-12-25 18:06:47",
+        "meta": {
+            "duration_sec": 108,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-bae8bbce2b",
+        "event": "page_view",
+        "vid": "v_seed_15",
+        "sid": "s_seed_015",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798248718,
+        "date": "2026-12-26 03:31:58",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-bb3bbc450e",
+        "event": "search",
+        "vid": "v_seed_15",
+        "sid": "s_seed_015",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798248736,
+        "date": "2026-12-26 03:32:16",
+        "meta": {
+            "query": "تجهيز عروسة",
+            "results_count": 6
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e4b593e2d5",
+        "event": "product_view",
+        "vid": "v_seed_15",
+        "sid": "s_seed_015",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798248758,
+        "date": "2026-12-26 03:32:38",
+        "meta": {
+            "product_id": 1,
+            "product_name": "طقم حلل جرانيت 10 قطع",
+            "category": "مطبخ",
+            "price": 390
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-2ca5e24065",
+        "event": "add_to_cart",
+        "vid": "v_seed_15",
+        "sid": "s_seed_015",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798248813,
+        "date": "2026-12-26 03:33:33",
+        "meta": {
+            "product_id": 1,
+            "product_name": "طقم حلل جرانيت 10 قطع",
+            "qty": 1,
+            "value": 390
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-af8e506101",
+        "event": "page_leave",
+        "vid": "v_seed_15",
+        "sid": "s_seed_015",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798248929,
+        "date": "2026-12-26 03:35:29",
+        "meta": {
+            "duration_sec": 211,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e20c3133c6",
+        "event": "page_view",
+        "vid": "v_seed_09",
+        "sid": "s_seed_033",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798269384,
+        "date": "2026-12-26 09:16:24",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-d8b6decf88",
+        "event": "search",
+        "vid": "v_seed_09",
+        "sid": "s_seed_033",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798269402,
+        "date": "2026-12-26 09:16:42",
+        "meta": {
+            "query": "فلتر مياه 7 مراحل",
+            "results_count": 0
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-5e2e8b79ae",
+        "event": "page_leave",
+        "vid": "v_seed_09",
+        "sid": "s_seed_033",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798269637,
+        "date": "2026-12-26 09:20:37",
+        "meta": {
+            "duration_sec": 253,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8233a8d1e8",
+        "event": "page_view",
+        "vid": "v_seed_03",
+        "sid": "s_seed_027",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798290162,
+        "date": "2026-12-26 15:02:42",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1662a60959",
+        "event": "search",
+        "vid": "v_seed_03",
+        "sid": "s_seed_027",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798290180,
+        "date": "2026-12-26 15:03:00",
+        "meta": {
+            "query": "خلاط كهربائي",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8dd90cc24e",
+        "event": "product_view",
+        "vid": "v_seed_03",
+        "sid": "s_seed_027",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798290202,
+        "date": "2026-12-26 15:03:22",
+        "meta": {
+            "product_id": 13,
+            "product_name": "أباجورة خشبية كلاسيك",
+            "category": "إضاءة",
+            "price": 85
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8a9daa62aa",
+        "event": "page_leave",
+        "vid": "v_seed_03",
+        "sid": "s_seed_027",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798290241,
+        "date": "2026-12-26 15:04:01",
+        "meta": {
+            "duration_sec": 79,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0ef0b963b7",
+        "event": "page_view",
+        "vid": "v_seed_21",
+        "sid": "s_seed_021",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798314340,
+        "date": "2026-12-26 21:45:40",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-25a7666243",
+        "event": "search",
+        "vid": "v_seed_21",
+        "sid": "s_seed_021",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798314358,
+        "date": "2026-12-26 21:45:58",
+        "meta": {
+            "query": "مكيف صحراوي",
+            "results_count": 0
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b7c6bbfdbc",
+        "event": "product_view",
+        "vid": "v_seed_21",
+        "sid": "s_seed_021",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798314380,
+        "date": "2026-12-26 21:46:20",
+        "meta": {
+            "product_id": 7,
+            "product_name": "طقم منظفات متعددة الأسطح",
+            "category": "تنظيف",
+            "price": 29
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1effbc31cd",
+        "event": "chat_open",
+        "vid": "v_seed_21",
+        "sid": "s_seed_021",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798314395,
+        "date": "2026-12-26 21:46:35",
+        "meta": [],
+        "sample": true
+    },
+    {
+        "id": "ev-19b508ad34",
+        "event": "chat_message",
+        "vid": "v_seed_21",
+        "sid": "s_seed_021",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798314408,
+        "date": "2026-12-26 21:46:48",
+        "meta": {
+            "topic": "استشارة شراء"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-94f383ca13",
+        "event": "product_view",
+        "vid": "v_seed_21",
+        "sid": "s_seed_021",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798314410,
+        "date": "2026-12-26 21:46:50",
+        "meta": {
+            "product_id": 12,
+            "product_name": "مصباح LED ذكي بالواي فاي",
+            "category": "إضاءة",
+            "price": 42
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-fe1eb9b8e0",
+        "event": "page_leave",
+        "vid": "v_seed_21",
+        "sid": "s_seed_021",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798314485,
+        "date": "2026-12-26 21:48:05",
+        "meta": {
+            "duration_sec": 145,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0a72a6a5d6",
+        "event": "page_view",
+        "vid": "v_seed_14",
+        "sid": "s_seed_038",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798324069,
+        "date": "2026-12-27 00:27:49",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-88882e40d8",
+        "event": "page_view",
+        "vid": "v_seed_14",
+        "sid": "s_seed_014",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798324181,
+        "date": "2026-12-27 00:29:41",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-dff00b419f",
+        "event": "product_view",
+        "vid": "v_seed_14",
+        "sid": "s_seed_014",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798324221,
+        "date": "2026-12-27 00:30:21",
+        "meta": {
+            "product_id": 14,
+            "product_name": "ساعة حائط ديكور صامتة",
+            "category": "ديكور",
+            "price": 55
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-7f1c198900",
+        "event": "page_leave",
+        "vid": "v_seed_14",
+        "sid": "s_seed_038",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798324227,
+        "date": "2026-12-27 00:30:27",
+        "meta": {
+            "duration_sec": 158,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f8cc5fb606",
+        "event": "add_to_cart",
+        "vid": "v_seed_14",
+        "sid": "s_seed_014",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798324276,
+        "date": "2026-12-27 00:31:16",
+        "meta": {
+            "product_id": 14,
+            "product_name": "ساعة حائط ديكور صامتة",
+            "qty": 1,
+            "value": 55
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0215359986",
+        "event": "page_leave",
+        "vid": "v_seed_14",
+        "sid": "s_seed_014",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798324363,
+        "date": "2026-12-27 00:32:43",
+        "meta": {
+            "duration_sec": 182,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-86461a9d0f",
+        "event": "page_view",
+        "vid": "v_seed_08",
+        "sid": "s_seed_032",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798344847,
+        "date": "2026-12-27 06:14:07",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-719a756744",
+        "event": "page_leave",
+        "vid": "v_seed_08",
+        "sid": "s_seed_032",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798345071,
+        "date": "2026-12-27 06:17:51",
+        "meta": {
+            "duration_sec": 224,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-37aa63c997",
+        "event": "page_view",
+        "vid": "v_seed_02",
+        "sid": "s_seed_026",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798365625,
+        "date": "2026-12-27 12:00:25",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c0e68b7ed8",
+        "event": "product_view",
+        "vid": "v_seed_02",
+        "sid": "s_seed_026",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798365665,
+        "date": "2026-12-27 12:01:05",
+        "meta": {
+            "product_id": 12,
+            "product_name": "مصباح LED ذكي بالواي فاي",
+            "category": "إضاءة",
+            "price": 42
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-95cd0204de",
+        "event": "page_leave",
+        "vid": "v_seed_02",
+        "sid": "s_seed_026",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798365675,
+        "date": "2026-12-27 12:01:15",
+        "meta": {
+            "duration_sec": 50,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-3bd5bdddba",
+        "event": "chat_open",
+        "vid": "v_seed_02",
+        "sid": "s_seed_026",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798365680,
+        "date": "2026-12-27 12:01:20",
+        "meta": [],
+        "sample": true
+    },
+    {
+        "id": "ev-181ae8f0e1",
+        "event": "chat_message",
+        "vid": "v_seed_02",
+        "sid": "s_seed_026",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798365693,
+        "date": "2026-12-27 12:01:33",
+        "meta": {
+            "topic": "استشارة شراء"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-305d9d8540",
+        "event": "page_view",
+        "vid": "v_seed_20",
+        "sid": "s_seed_020",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798389803,
+        "date": "2026-12-27 18:43:23",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-46b4de5b96",
+        "event": "product_view",
+        "vid": "v_seed_20",
+        "sid": "s_seed_020",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798389843,
+        "date": "2026-12-27 18:44:03",
+        "meta": {
+            "product_id": 6,
+            "product_name": "ممسحة دوارة مع جردل",
+            "category": "تنظيف",
+            "price": 49
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8c61a9b41f",
+        "event": "page_leave",
+        "vid": "v_seed_20",
+        "sid": "s_seed_020",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798389919,
+        "date": "2026-12-27 18:45:19",
+        "meta": {
+            "duration_sec": 116,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-50148095ea",
+        "event": "page_view",
+        "vid": "v_seed_07",
+        "sid": "s_seed_031",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798420310,
+        "date": "2026-12-28 03:11:50",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8a6c027819",
+        "event": "search",
+        "vid": "v_seed_07",
+        "sid": "s_seed_031",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798420328,
+        "date": "2026-12-28 03:12:08",
+        "meta": {
+            "query": "غسالة صحون",
+            "results_count": 0
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-46a0b6b34d",
+        "event": "category_filter",
+        "vid": "v_seed_07",
+        "sid": "s_seed_031",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798420335,
+        "date": "2026-12-28 03:12:15",
+        "meta": {
+            "category": "مفروشات"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8f01fab7fc",
+        "event": "product_view",
+        "vid": "v_seed_07",
+        "sid": "s_seed_031",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798420350,
+        "date": "2026-12-28 03:12:30",
+        "meta": {
+            "product_id": 3,
+            "product_name": "خلاط كهربائي 1000 وات",
+            "category": "أجهزة كهربائية",
+            "price": 185
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-87fc170145",
+        "event": "chat_open",
+        "vid": "v_seed_07",
+        "sid": "s_seed_031",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798420365,
+        "date": "2026-12-28 03:12:45",
+        "meta": [],
+        "sample": true
+    },
+    {
+        "id": "ev-a95f5de017",
+        "event": "chat_message",
+        "vid": "v_seed_07",
+        "sid": "s_seed_031",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798420378,
+        "date": "2026-12-28 03:12:58",
+        "meta": {
+            "topic": "استشارة شراء"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-d58588325d",
+        "event": "page_leave",
+        "vid": "v_seed_07",
+        "sid": "s_seed_031",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798420505,
+        "date": "2026-12-28 03:15:05",
+        "meta": {
+            "duration_sec": 195,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1c9194c61b",
+        "event": "page_view",
+        "vid": "v_seed_01",
+        "sid": "s_seed_025",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798444488,
+        "date": "2026-12-28 09:54:48",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-966d4cf0a2",
+        "event": "search",
+        "vid": "v_seed_01",
+        "sid": "s_seed_025",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798444506,
+        "date": "2026-12-28 09:55:06",
+        "meta": {
+            "query": "مفارش سرير قطن",
+            "results_count": 3
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-2b5950f971",
+        "event": "category_filter",
+        "vid": "v_seed_01",
+        "sid": "s_seed_025",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798444513,
+        "date": "2026-12-28 09:55:13",
+        "meta": {
+            "category": "ديكور"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-323598e651",
+        "event": "product_view",
+        "vid": "v_seed_01",
+        "sid": "s_seed_025",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798444528,
+        "date": "2026-12-28 09:55:28",
+        "meta": {
+            "product_id": 11,
+            "product_name": "فوط حمام قطن مصري 4 قطع",
+            "category": "مفروشات",
+            "price": 69
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-d293e12ad8",
+        "event": "product_view",
+        "vid": "v_seed_01",
+        "sid": "s_seed_025",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798444558,
+        "date": "2026-12-28 09:55:58",
+        "meta": {
+            "product_id": 2,
+            "product_name": "طقم سكاكين ستانلس 6 قطع",
+            "category": "مطبخ",
+            "price": 95
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-18fda55c3a",
+        "event": "page_leave",
+        "vid": "v_seed_01",
+        "sid": "s_seed_025",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "mobile",
+        "ts": 1798444749,
+        "date": "2026-12-28 09:59:09",
+        "meta": {
+            "duration_sec": 261,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-a891f60c10",
+        "event": "page_view",
+        "vid": "v_seed_19",
+        "sid": "s_seed_019",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798465266,
+        "date": "2026-12-28 15:41:06",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e604ca33e5",
+        "event": "search",
+        "vid": "v_seed_19",
+        "sid": "s_seed_019",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798465284,
+        "date": "2026-12-28 15:41:24",
+        "meta": {
+            "query": "ماكينة قهوة",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-607c1b1752",
+        "event": "category_filter",
+        "vid": "v_seed_19",
+        "sid": "s_seed_019",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798465291,
+        "date": "2026-12-28 15:41:31",
+        "meta": {
+            "category": "تنظيف"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4c261d89dd",
+        "event": "product_view",
+        "vid": "v_seed_19",
+        "sid": "s_seed_019",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798465306,
+        "date": "2026-12-28 15:41:46",
+        "meta": {
+            "product_id": 5,
+            "product_name": "مكنسة كهربائية 2000 وات",
+            "category": "أجهزة كهربائية",
+            "price": 460
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4ee0dd5d4a",
+        "event": "page_leave",
+        "vid": "v_seed_19",
+        "sid": "s_seed_019",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798465353,
+        "date": "2026-12-28 15:42:33",
+        "meta": {
+            "duration_sec": 87,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-be45c94429",
+        "event": "page_view",
+        "vid": "v_seed_13",
+        "sid": "s_seed_037",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798485932,
+        "date": "2026-12-28 21:25:32",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e22814fee9",
+        "event": "search",
+        "vid": "v_seed_13",
+        "sid": "s_seed_037",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798485950,
+        "date": "2026-12-28 21:25:50",
+        "meta": {
+            "query": "تجهيز عروسة",
+            "results_count": 6
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-ebe2b64f58",
+        "event": "category_filter",
+        "vid": "v_seed_13",
+        "sid": "s_seed_037",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798485957,
+        "date": "2026-12-28 21:25:57",
+        "meta": {
+            "category": "أجهزة كهربائية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4d66475bcd",
+        "event": "page_view",
+        "vid": "v_seed_13",
+        "sid": "s_seed_013",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798486044,
+        "date": "2026-12-28 21:27:24",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-ffed02a49d",
+        "event": "page_leave",
+        "vid": "v_seed_13",
+        "sid": "s_seed_037",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798486061,
+        "date": "2026-12-28 21:27:41",
+        "meta": {
+            "duration_sec": 129,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-93122d61d3",
+        "event": "search",
+        "vid": "v_seed_13",
+        "sid": "s_seed_013",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798486062,
+        "date": "2026-12-28 21:27:42",
+        "meta": {
+            "query": "طقم حلل جرانيت",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-ba94b01f15",
+        "event": "category_filter",
+        "vid": "v_seed_13",
+        "sid": "s_seed_013",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798486069,
+        "date": "2026-12-28 21:27:49",
+        "meta": {
+            "category": "إضاءة"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-a3ceb7a62a",
+        "event": "product_view",
+        "vid": "v_seed_13",
+        "sid": "s_seed_013",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798486084,
+        "date": "2026-12-28 21:28:04",
+        "meta": {
+            "product_id": 13,
+            "product_name": "أباجورة خشبية كلاسيك",
+            "category": "إضاءة",
+            "price": 85
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b182dc7acb",
+        "event": "product_view",
+        "vid": "v_seed_13",
+        "sid": "s_seed_013",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798486114,
+        "date": "2026-12-28 21:28:34",
+        "meta": {
+            "product_id": 4,
+            "product_name": "غلاية مياه كهربائية 1.7 لتر",
+            "category": "أجهزة كهربائية",
+            "price": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0b4d757572",
+        "event": "add_to_cart",
+        "vid": "v_seed_13",
+        "sid": "s_seed_013",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798486139,
+        "date": "2026-12-28 21:28:59",
+        "meta": {
+            "product_id": 13,
+            "product_name": "أباجورة خشبية كلاسيك",
+            "qty": 1,
+            "value": 85
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e6e7027e0d",
+        "event": "page_leave",
+        "vid": "v_seed_13",
+        "sid": "s_seed_013",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798486197,
+        "date": "2026-12-28 21:29:57",
+        "meta": {
+            "duration_sec": 153,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-912a3d022e",
+        "event": "page_view",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798495885,
+        "date": "2026-12-29 00:11:25",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-fb31743d7d",
+        "event": "product_view",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798495925,
+        "date": "2026-12-29 00:12:05",
+        "meta": {
+            "product_id": 6,
+            "product_name": "ممسحة دوارة مع جردل",
+            "category": "تنظيف",
+            "price": 49
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8236b7cd4d",
+        "event": "chat_open",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798495940,
+        "date": "2026-12-29 00:12:20",
+        "meta": [],
+        "sample": true
+    },
+    {
+        "id": "ev-1e9f669b31",
+        "event": "chat_message",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798495953,
+        "date": "2026-12-29 00:12:33",
+        "meta": {
+            "topic": "استشارة شراء"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-810a0a32ec",
+        "event": "add_to_cart",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798495980,
+        "date": "2026-12-29 00:13:00",
+        "meta": {
+            "product_id": 6,
+            "product_name": "ممسحة دوارة مع جردل",
+            "qty": 1,
+            "value": 49
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-2f09da48d2",
+        "event": "checkout_start",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798496025,
+        "date": "2026-12-29 00:13:45",
+        "meta": {
+            "cart_total": 49,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-147d99d473",
+        "event": "page_leave",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798496075,
+        "date": "2026-12-29 00:14:35",
+        "meta": {
+            "duration_sec": 190,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1cbb8de97e",
+        "event": "purchase",
+        "vid": "v_seed_06",
+        "sid": "s_seed_006",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "tablet",
+        "ts": 1798496095,
+        "date": "2026-12-29 00:14:55",
+        "meta": {
+            "order_id": "SH-SEED-6",
+            "total": 49,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-553b749e10",
+        "event": "page_view",
+        "vid": "v_seed_10",
+        "sid": "s_seed_010",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497158,
+        "date": "2026-12-29 00:32:38",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-60e661802a",
+        "event": "category_filter",
+        "vid": "v_seed_10",
+        "sid": "s_seed_010",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497183,
+        "date": "2026-12-29 00:33:03",
+        "meta": {
+            "category": "مفروشات"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c123dbae8c",
+        "event": "product_view",
+        "vid": "v_seed_10",
+        "sid": "s_seed_010",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497198,
+        "date": "2026-12-29 00:33:18",
+        "meta": {
+            "product_id": 10,
+            "product_name": "طقم مفارش سرير قطن 100%",
+            "category": "مفروشات",
+            "price": 140
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-25a3bb3c19",
+        "event": "page_view",
+        "vid": "v_seed_09",
+        "sid": "s_seed_009",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798497203,
+        "date": "2026-12-29 00:33:23",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-8b75a3ca77",
+        "event": "search",
+        "vid": "v_seed_09",
+        "sid": "s_seed_009",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798497221,
+        "date": "2026-12-29 00:33:41",
+        "meta": {
+            "query": "غسالة صحون",
+            "results_count": 0
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-05da1e57f8",
+        "event": "page_leave",
+        "vid": "v_seed_10",
+        "sid": "s_seed_010",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497224,
+        "date": "2026-12-29 00:33:44",
+        "meta": {
+            "duration_sec": 66,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-32190b6bee",
+        "event": "product_view",
+        "vid": "v_seed_09",
+        "sid": "s_seed_009",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798497243,
+        "date": "2026-12-29 00:34:03",
+        "meta": {
+            "product_id": 9,
+            "product_name": "علب تخزين زجاجية 5 قطع",
+            "category": "مطبخ",
+            "price": 59
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-9b4753285c",
+        "event": "page_view",
+        "vid": "v_seed_08",
+        "sid": "s_seed_008",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497248,
+        "date": "2026-12-29 00:34:08",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-10e45376b0",
+        "event": "add_to_cart",
+        "vid": "v_seed_10",
+        "sid": "s_seed_010",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497253,
+        "date": "2026-12-29 00:34:13",
+        "meta": {
+            "product_id": 10,
+            "product_name": "طقم مفارش سرير قطن 100%",
+            "qty": 1,
+            "value": 140
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-50e14c06ef",
+        "event": "product_view",
+        "vid": "v_seed_09",
+        "sid": "s_seed_009",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798497273,
+        "date": "2026-12-29 00:34:33",
+        "meta": {
+            "product_id": 14,
+            "product_name": "ساعة حائط ديكور صامتة",
+            "category": "ديكور",
+            "price": 55
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-03f5d29fd5",
+        "event": "product_view",
+        "vid": "v_seed_08",
+        "sid": "s_seed_008",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497288,
+        "date": "2026-12-29 00:34:48",
+        "meta": {
+            "product_id": 8,
+            "product_name": "سلة غسيل قابلة للطي",
+            "category": "تنظيم وتخزين",
+            "price": 20
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b2811bd5dd",
+        "event": "page_view",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497293,
+        "date": "2026-12-29 00:34:53",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c624e3ad4b",
+        "event": "add_to_cart",
+        "vid": "v_seed_09",
+        "sid": "s_seed_009",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798497298,
+        "date": "2026-12-29 00:34:58",
+        "meta": {
+            "product_id": 9,
+            "product_name": "علب تخزين زجاجية 5 قطع",
+            "qty": 1,
+            "value": 59
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-4cab131668",
+        "event": "checkout_start",
+        "vid": "v_seed_10",
+        "sid": "s_seed_010",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497298,
+        "date": "2026-12-29 00:34:58",
+        "meta": {
+            "cart_total": 140,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-993df75ab6",
+        "event": "search",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497311,
+        "date": "2026-12-29 00:35:11",
+        "meta": {
+            "query": "مصباح ذكي",
+            "results_count": 2
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f8445fc872",
+        "event": "category_filter",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497318,
+        "date": "2026-12-29 00:35:18",
+        "meta": {
+            "category": "تنظيم وتخزين"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0d35e3fbae",
+        "event": "product_view",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497333,
+        "date": "2026-12-29 00:35:33",
+        "meta": {
+            "product_id": 7,
+            "product_name": "طقم منظفات متعددة الأسطح",
+            "category": "تنظيف",
+            "price": 29
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b1620582e4",
+        "event": "add_to_cart",
+        "vid": "v_seed_08",
+        "sid": "s_seed_008",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497343,
+        "date": "2026-12-29 00:35:43",
+        "meta": {
+            "product_id": 8,
+            "product_name": "سلة غسيل قابلة للطي",
+            "qty": 1,
+            "value": 20
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c02442faa8",
+        "event": "checkout_start",
+        "vid": "v_seed_09",
+        "sid": "s_seed_009",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798497343,
+        "date": "2026-12-29 00:35:43",
+        "meta": {
+            "cart_total": 59,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-9f6762fd99",
+        "event": "page_view",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497383,
+        "date": "2026-12-29 00:36:23",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b90a9e5187",
+        "event": "add_to_cart",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497388,
+        "date": "2026-12-29 00:36:28",
+        "meta": {
+            "product_id": 7,
+            "product_name": "طقم منظفات متعددة الأسطح",
+            "qty": 1,
+            "value": 29
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-62f172eb12",
+        "event": "checkout_start",
+        "vid": "v_seed_08",
+        "sid": "s_seed_008",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497388,
+        "date": "2026-12-29 00:36:28",
+        "meta": {
+            "cart_total": 20,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-7a4bc18b02",
+        "event": "search",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497401,
+        "date": "2026-12-29 00:36:41",
+        "meta": {
+            "query": "خلاط كهربائي",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-5f00b26462",
+        "event": "product_view",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497423,
+        "date": "2026-12-29 00:37:03",
+        "meta": {
+            "product_id": 5,
+            "product_name": "مكنسة كهربائية 2000 وات",
+            "category": "أجهزة كهربائية",
+            "price": 460
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-a10aa18880",
+        "event": "page_view",
+        "vid": "v_seed_04",
+        "sid": "s_seed_004",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798497428,
+        "date": "2026-12-29 00:37:08",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f05ccff9bc",
+        "event": "checkout_start",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497433,
+        "date": "2026-12-29 00:37:13",
+        "meta": {
+            "cart_total": 29,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1f754137c5",
+        "event": "category_filter",
+        "vid": "v_seed_04",
+        "sid": "s_seed_004",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798497453,
+        "date": "2026-12-29 00:37:33",
+        "meta": {
+            "category": "ديكور"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-603096acc8",
+        "event": "product_view",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497453,
+        "date": "2026-12-29 00:37:33",
+        "meta": {
+            "product_id": 10,
+            "product_name": "طقم مفارش سرير قطن 100%",
+            "category": "مفروشات",
+            "price": 140
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-747eba2270",
+        "event": "product_view",
+        "vid": "v_seed_04",
+        "sid": "s_seed_004",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798497468,
+        "date": "2026-12-29 00:37:48",
+        "meta": {
+            "product_id": 4,
+            "product_name": "غلاية مياه كهربائية 1.7 لتر",
+            "category": "أجهزة كهربائية",
+            "price": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0a4f6e87ab",
+        "event": "page_view",
+        "vid": "v_seed_03",
+        "sid": "s_seed_003",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497473,
+        "date": "2026-12-29 00:37:53",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-84cdb36c20",
+        "event": "add_to_cart",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497478,
+        "date": "2026-12-29 00:37:58",
+        "meta": {
+            "product_id": 5,
+            "product_name": "مكنسة كهربائية 2000 وات",
+            "qty": 1,
+            "value": 460
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-3aac9a3ed4",
+        "event": "page_leave",
+        "vid": "v_seed_09",
+        "sid": "s_seed_009",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "mobile",
+        "ts": 1798497480,
+        "date": "2026-12-29 00:38:00",
+        "meta": {
+            "duration_sec": 277,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-941e000116",
+        "event": "search",
+        "vid": "v_seed_03",
+        "sid": "s_seed_003",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497491,
+        "date": "2026-12-29 00:38:11",
+        "meta": {
+            "query": "مفارش سرير قطن",
+            "results_count": 3
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-2264f11bdc",
+        "event": "page_leave",
+        "vid": "v_seed_08",
+        "sid": "s_seed_008",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497496,
+        "date": "2026-12-29 00:38:16",
+        "meta": {
+            "duration_sec": 248,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-514cb9c692",
+        "event": "purchase",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497503,
+        "date": "2026-12-29 00:38:23",
+        "meta": {
+            "order_id": "SH-SEED-7",
+            "total": 29,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-cd05cfbf79",
+        "event": "page_leave",
+        "vid": "v_seed_07",
+        "sid": "s_seed_007",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497512,
+        "date": "2026-12-29 00:38:32",
+        "meta": {
+            "duration_sec": 219,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-ba4b93ab05",
+        "event": "product_view",
+        "vid": "v_seed_03",
+        "sid": "s_seed_003",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497513,
+        "date": "2026-12-29 00:38:33",
+        "meta": {
+            "product_id": 3,
+            "product_name": "خلاط كهربائي 1000 وات",
+            "category": "أجهزة كهربائية",
+            "price": 185
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-588546ad1d",
+        "event": "page_view",
+        "vid": "v_seed_02",
+        "sid": "s_seed_002",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497518,
+        "date": "2026-12-29 00:38:38",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f65d096b36",
+        "event": "add_to_cart",
+        "vid": "v_seed_04",
+        "sid": "s_seed_004",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798497523,
+        "date": "2026-12-29 00:38:43",
+        "meta": {
+            "product_id": 4,
+            "product_name": "غلاية مياه كهربائية 1.7 لتر",
+            "qty": 1,
+            "value": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-cd49947d1f",
+        "event": "checkout_start",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497523,
+        "date": "2026-12-29 00:38:43",
+        "meta": {
+            "cart_total": 460,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-7c3508776f",
+        "event": "page_leave",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497544,
+        "date": "2026-12-29 00:39:04",
+        "meta": {
+            "duration_sec": 161,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-a1a059f586",
+        "event": "product_view",
+        "vid": "v_seed_02",
+        "sid": "s_seed_002",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497558,
+        "date": "2026-12-29 00:39:18",
+        "meta": {
+            "product_id": 2,
+            "product_name": "طقم سكاكين ستانلس 6 قطع",
+            "category": "مطبخ",
+            "price": 95
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-fb7d773550",
+        "event": "page_leave",
+        "vid": "v_seed_04",
+        "sid": "s_seed_004",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798497560,
+        "date": "2026-12-29 00:39:20",
+        "meta": {
+            "duration_sec": 132,
+            "scroll_pct": 100
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-7f625031c9",
+        "event": "page_view",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497563,
+        "date": "2026-12-29 00:39:23",
+        "meta": {
+            "title": "الرئيسية"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c5526c306e",
+        "event": "add_to_cart",
+        "vid": "v_seed_03",
+        "sid": "s_seed_003",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497568,
+        "date": "2026-12-29 00:39:28",
+        "meta": {
+            "product_id": 3,
+            "product_name": "خلاط كهربائي 1000 وات",
+            "qty": 1,
+            "value": 185
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-cebed1f4c6",
+        "event": "checkout_start",
+        "vid": "v_seed_04",
+        "sid": "s_seed_004",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798497568,
+        "date": "2026-12-29 00:39:28",
+        "meta": {
+            "cart_total": 75,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-568f70889c",
+        "event": "page_leave",
+        "vid": "v_seed_03",
+        "sid": "s_seed_003",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497576,
+        "date": "2026-12-29 00:39:36",
+        "meta": {
+            "duration_sec": 103,
+            "scroll_pct": 75
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f7a27544c2",
+        "event": "search",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497581,
+        "date": "2026-12-29 00:39:41",
+        "meta": {
+            "query": "قلاية هوائية",
+            "results_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-962e4d16de",
+        "event": "category_filter",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497588,
+        "date": "2026-12-29 00:39:48",
+        "meta": {
+            "category": "مطبخ"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-ea1afe9c3d",
+        "event": "page_leave",
+        "vid": "v_seed_02",
+        "sid": "s_seed_002",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497592,
+        "date": "2026-12-29 00:39:52",
+        "meta": {
+            "duration_sec": 74,
+            "scroll_pct": 50
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-315a991c65",
+        "event": "purchase",
+        "vid": "v_seed_05",
+        "sid": "s_seed_005",
+        "path": "\/",
+        "referrer": "WhatsApp",
+        "device": "desktop",
+        "ts": 1798497593,
+        "date": "2026-12-29 00:39:53",
+        "meta": {
+            "order_id": "SH-SEED-5",
+            "total": 460,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-a9a45cab1c",
+        "event": "product_view",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497603,
+        "date": "2026-12-29 00:40:03",
+        "meta": {
+            "product_id": 1,
+            "product_name": "طقم حلل جرانيت 10 قطع",
+            "category": "مطبخ",
+            "price": 390
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-ac76e0f2bd",
+        "event": "page_leave",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497608,
+        "date": "2026-12-29 00:40:08",
+        "meta": {
+            "duration_sec": 45,
+            "scroll_pct": 25
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b8801ee96f",
+        "event": "add_to_cart",
+        "vid": "v_seed_02",
+        "sid": "s_seed_002",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497613,
+        "date": "2026-12-29 00:40:13",
+        "meta": {
+            "product_id": 2,
+            "product_name": "طقم سكاكين ستانلس 6 قطع",
+            "qty": 1,
+            "value": 95
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-c302312e3d",
+        "event": "checkout_start",
+        "vid": "v_seed_03",
+        "sid": "s_seed_003",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497613,
+        "date": "2026-12-29 00:40:13",
+        "meta": {
+            "cart_total": 185,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-7209dc46ad",
+        "event": "chat_open",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497618,
+        "date": "2026-12-29 00:40:18",
+        "meta": [],
+        "sample": true
+    },
+    {
+        "id": "ev-fa8d3dccfd",
+        "event": "chat_message",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497631,
+        "date": "2026-12-29 00:40:31",
+        "meta": {
+            "topic": "استشارة شراء"
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-e7d3c3b4e5",
+        "event": "product_view",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497633,
+        "date": "2026-12-29 00:40:33",
+        "meta": {
+            "product_id": 6,
+            "product_name": "ممسحة دوارة مع جردل",
+            "category": "تنظيف",
+            "price": 49
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-94b910b7d0",
+        "event": "purchase",
+        "vid": "v_seed_04",
+        "sid": "s_seed_004",
+        "path": "\/",
+        "referrer": "Instagram",
+        "device": "desktop",
+        "ts": 1798497638,
+        "date": "2026-12-29 00:40:38",
+        "meta": {
+            "order_id": "SH-SEED-4",
+            "total": 75,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1a3e267128",
+        "event": "add_to_cart",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497658,
+        "date": "2026-12-29 00:40:58",
+        "meta": {
+            "product_id": 1,
+            "product_name": "طقم حلل جرانيت 10 قطع",
+            "qty": 1,
+            "value": 390
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-bb5d287479",
+        "event": "checkout_start",
+        "vid": "v_seed_02",
+        "sid": "s_seed_002",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497658,
+        "date": "2026-12-29 00:40:58",
+        "meta": {
+            "cart_total": 95,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-0ede4440be",
+        "event": "purchase",
+        "vid": "v_seed_03",
+        "sid": "s_seed_003",
+        "path": "\/",
+        "referrer": "Facebook",
+        "device": "mobile",
+        "ts": 1798497683,
+        "date": "2026-12-29 00:41:23",
+        "meta": {
+            "order_id": "SH-SEED-3",
+            "total": 185,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-f9807ae918",
+        "event": "checkout_start",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497703,
+        "date": "2026-12-29 00:41:43",
+        "meta": {
+            "cart_total": 390,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-b0bf5c66f0",
+        "event": "purchase",
+        "vid": "v_seed_02",
+        "sid": "s_seed_002",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497728,
+        "date": "2026-12-29 00:42:08",
+        "meta": {
+            "order_id": "SH-SEED-2",
+            "total": 95,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-9c5c635815",
+        "event": "purchase",
+        "vid": "v_seed_01",
+        "sid": "s_seed_001",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497773,
+        "date": "2026-12-29 00:42:53",
+        "meta": {
+            "order_id": "SH-SEED-1",
+            "total": 390,
+            "items_count": 1
+        },
+        "sample": true
+    },
+    {
+        "id": "ev-1fc388e859",
+        "event": "page_view",
+        "vid": "v_e2e_s1",
+        "sid": "s_e2e_s1",
+        "path": "\/",
+        "referrer": "بحث Google",
+        "device": "mobile",
+        "ts": 1798497743,
+        "date": "2026-12-29 00:42:23",
+        "meta": {
+            "title": "الشريف"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-0d74e55fa7",
+        "event": "search",
+        "vid": "v_e2e_s1",
+        "sid": "s_e2e_s1",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497743,
+        "date": "2026-12-29 00:42:23",
+        "meta": {
+            "query": "طقم شاي مغربي",
+            "results_count": 0
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-9a4602bd3c",
+        "event": "product_view",
+        "vid": "v_e2e_s1",
+        "sid": "s_e2e_s1",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497743,
+        "date": "2026-12-29 00:42:23",
+        "meta": {
+            "product_id": 21,
+            "product_name": "ماكينة تحضير القهوة الإسبريسو",
+            "category": "مطبخ",
+            "price": 265
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-d22bc9ef6c",
+        "event": "add_to_cart",
+        "vid": "v_e2e_s1",
+        "sid": "s_e2e_s1",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "mobile",
+        "ts": 1798497743,
+        "date": "2026-12-29 00:42:23",
+        "meta": {
+            "product_id": 21,
+            "product_name": "ماكينة تحضير القهوة الإسبريسو",
+            "qty": 1,
+            "value": 265
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-4235cb8fc9",
+        "event": "page_view",
+        "vid": "v_n6m7xijt4ia4",
+        "sid": "s_bgrw850w4ia5",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798497751,
+        "date": "2026-12-29 00:42:31",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-b976b85881",
+        "event": "page_leave",
+        "vid": "v_n6m7xijt4ia4",
+        "sid": "s_bgrw850w4ia5",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798497753,
+        "date": "2026-12-29 00:42:33",
+        "meta": {
+            "duration_sec": 5,
+            "scroll_pct": 0
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-f908c025b2",
+        "event": "page_view",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3l2h5jbii0kt",
+        "path": "\/index.php",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798498381,
+        "date": "2026-12-29 00:53:01",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-b64538f077",
+        "event": "page_leave",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3l2h5jbii0kt",
+        "path": "\/index.php",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798498385,
+        "date": "2026-12-29 00:53:05",
+        "meta": {
+            "duration_sec": 4,
+            "scroll_pct": 0
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-fc4b61075c",
+        "event": "page_view",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_m74jjixgc72h",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798499789,
+        "date": "2026-12-29 01:16:29",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-a0c36e9542",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_m74jjixgc72h",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798499802,
+        "date": "2026-12-29 01:16:42",
+        "meta": {
+            "scroll_pct": 25
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-964523e613",
+        "event": "chat_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_m74jjixgc72h",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798499803,
+        "date": "2026-12-29 01:16:43",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-5d8bfd02ee",
+        "event": "product_view",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_m74jjixgc72h",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798499807,
+        "date": "2026-12-29 01:16:47",
+        "meta": {
+            "product_id": 38,
+            "product_name": "ثريا معلقة فاخرة بإضاءة دافئة للصالون",
+            "category": "إضاءة",
+            "price": 275
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-6ae4a7c2fd",
+        "event": "page_leave",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_m74jjixgc72h",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798499813,
+        "date": "2026-12-29 01:16:53",
+        "meta": {
+            "duration_sec": 24,
+            "scroll_pct": 34
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-f98e9d587f",
+        "event": "page_view",
+        "vid": "v_16idzvwq2mnf",
+        "sid": "s_ierkrjuw2mng",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798501022,
+        "date": "2026-12-29 01:37:02",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-4664356179",
+        "event": "page_leave",
+        "vid": "v_16idzvwq2mnf",
+        "sid": "s_ierkrjuw2mng",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798501035,
+        "date": "2026-12-29 01:37:15",
+        "meta": {
+            "duration_sec": 14,
+            "scroll_pct": 0
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-ad05ae498d",
+        "event": "page_view",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502322,
+        "date": "2026-12-29 01:58:42",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-05a6d22602",
+        "event": "page_leave",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502323,
+        "date": "2026-12-29 01:58:43",
+        "meta": {
+            "duration_sec": 1,
+            "scroll_pct": 0
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-3771a113f3",
+        "event": "chat_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502336,
+        "date": "2026-12-29 01:58:56",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-6378e2fa98",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502350,
+        "date": "2026-12-29 01:59:10",
+        "meta": {
+            "scroll_pct": 25
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-c9f555ef26",
+        "event": "chat_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502352,
+        "date": "2026-12-29 01:59:12",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-3d0dd9b46e",
+        "event": "builder_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502355,
+        "date": "2026-12-29 01:59:15",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-039e4f663d",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502390,
+        "date": "2026-12-29 01:59:50",
+        "meta": {
+            "scroll_pct": 50
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-ebeae0a4f8",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_693enlmsuhd2",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798502392,
+        "date": "2026-12-29 01:59:52",
+        "meta": {
+            "scroll_pct": 75
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-ca573a808e",
+        "event": "page_view",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3rpaz66rtove",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798569470,
+        "date": "2026-12-29 20:37:50",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-601c017bda",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3rpaz66rtove",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798569488,
+        "date": "2026-12-29 20:38:08",
+        "meta": {
+            "scroll_pct": 25
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-a9502a01e1",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3rpaz66rtove",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798569488,
+        "date": "2026-12-29 20:38:08",
+        "meta": {
+            "scroll_pct": 50
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-c1e5a7c9a5",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3rpaz66rtove",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798569488,
+        "date": "2026-12-29 20:38:08",
+        "meta": {
+            "scroll_pct": 75
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-9bb26e1262",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3rpaz66rtove",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798569488,
+        "date": "2026-12-29 20:38:08",
+        "meta": {
+            "scroll_pct": 100
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-324b40ca9e",
+        "event": "page_leave",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_3rpaz66rtove",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798569511,
+        "date": "2026-12-29 20:38:31",
+        "meta": {
+            "duration_sec": 41,
+            "scroll_pct": 100
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-5910b9df08",
+        "event": "page_view",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633382,
+        "date": "2026-12-30 14:23:02",
+        "meta": {
+            "title": "الشريف للمواد والأدوات المنزلية | تسوق ذكي بالذكاء الاصطناعي"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-192c6798e7",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633392,
+        "date": "2026-12-30 14:23:12",
+        "meta": {
+            "scroll_pct": 25
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-93ea6df2e6",
+        "event": "page_leave",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633404,
+        "date": "2026-12-30 14:23:24",
+        "meta": {
+            "duration_sec": 23,
+            "scroll_pct": 49
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-93c1789b55",
+        "event": "chat_open",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633424,
+        "date": "2026-12-30 14:23:44",
+        "meta": [],
+        "sample": false
+    },
+    {
+        "id": "ev-a501a54226",
+        "event": "chat_message",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633427,
+        "date": "2026-12-30 14:23:47",
+        "meta": {
+            "topic": "قارن بين الخلاط والقلاية"
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-e1c0ad8938",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633455,
+        "date": "2026-12-30 14:24:15",
+        "meta": {
+            "scroll_pct": 50
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-fd699cee98",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633455,
+        "date": "2026-12-30 14:24:15",
+        "meta": {
+            "scroll_pct": 75
+        },
+        "sample": false
+    },
+    {
+        "id": "ev-4da0cf2f07",
+        "event": "scroll_depth",
+        "vid": "v_zfsq8w9ui0ks",
+        "sid": "s_d9ohvmu7vjqt",
+        "path": "\/",
+        "referrer": "زيارة مباشرة",
+        "device": "desktop",
+        "ts": 1798633456,
+        "date": "2026-12-30 14:24:16",
+        "meta": {
+            "scroll_pct": 100
+        },
+        "sample": false
+    }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "code": "SHARIF10",
+    "type": "percent",
+    "value": 10,
+    "min_order": 100,
+    "max_discount": 60,
+    "active": true,
+    "label": "خصم 10% للطلبات فوق 100 د.ل",
+    "uses": 3
+  },
+  {
+    "code": "WELCOME15",
+    "type": "fixed",
+    "value": 15,
+    "min_order": 80,
+    "max_discount": 15,
+    "active": true,
+    "label": "خصم 15 د.ل ترحيبي للطلبات فوق 80 د.ل",
+    "uses": 1
+  },
+  {
+    "code": "BRIDE20",
+    "type": "percent",
+    "value": 15,
+    "min_order": 350,
+    "max_discount": 120,
+    "active": true,
+    "label": "خصم تجهيز العرائس 15% فوق 350 د.ل",
+    "uses": 0
+  }
+]

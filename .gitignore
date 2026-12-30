@@ -1,0 +1,11 @@
+# ملفات حساسة وبيانات تشغيل محلية لا تُرفع إلى GitHub أبداً
+data/.settings.json
+data/.ratelimit.json
+.env
+.env.local
+.env.*
+.vercel/
+*.bat
+*.log
+Thumbs.db
+.DS_Store
